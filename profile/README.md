@@ -1,6 +1,6 @@
 Tape at it's finest.
 
-At Duct Tape Dept you will see random projects we make to solve small - big daily or just annoying tasks.
+At Duct Tape Dept you will see random projects we make to solve small to big daily or just annoying tasks.
 As of now a few projects are underway and will most likely be released somewhat soon.
 
 Some teasers as to what these may be:
